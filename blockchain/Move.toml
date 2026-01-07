@@ -1,0 +1,11 @@
+[package]
+name = "loomclip"
+version = "1.0.0"
+
+[addresses]
+loomclip = "_"
+
+[dependencies]
+AptosFramework = { git = "https://github.com/aptos-labs/aptos-framework.git", subdir = "aptos-framework", rev = "fa447fba70292f3f2539412f8edada7f6a585cb6" }
+AptosStdlib = { git = "https://github.com/aptos-labs/aptos-framework.git", subdir = "aptos-stdlib", rev = "fa447fba70292f3f2539412f8edada7f6a585cb6" }
+MoveStdlib = { git = "https://github.com/aptos-labs/aptos-framework.git", subdir = "move-stdlib", rev = "fa447fba70292f3f2539412f8edada7f6a585cb6" }
