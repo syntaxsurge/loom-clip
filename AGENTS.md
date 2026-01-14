@@ -330,7 +330,7 @@ Select **one** backend stack (Drizzle+Supabase or Convex) per project by default
 - `/` short-form feed backed by Convex posts
 - `/following` feed of clips from followed creators
 - `/creators` creator directory with suggested + following lists
-- `/start` Movement testnet onboarding wizard (Privy social login + native wallet connect + faucet)
+- `/start` Movement testnet onboarding wizard (Privy social login + native wallet connect + faucet) with an embedded demo video when `DEMO_VIDEO_URL` is set
 - `/upload` upload a new video post
 - `/profile/[id]` creator profile with posts
 - `/post/[postId]/[userId]` post detail + comments
@@ -367,7 +367,7 @@ Select **one** backend stack (Drizzle+Supabase or Convex) per project by default
 - Yield vault deposits and withdrawals interact with the on-chain vault module, with the UI estimating withdrawable MOVE from vault shares and logging receipts for activity entries
 - Move modules live in `blockchain/` and define yield vault, boost vaults, sponsor hub, invoice receipts, boost pass, and simulated yield streaming for Movement deployments
 - Wallet-gated views render skeleton placeholders while connection state resolves; wallet connect happens via the global nav
-- Demo video and pitch deck redirects resolve from `DEMO_VIDEO_URL` and `PITCH_DECK_URL`
+- Demo video and pitch deck redirects resolve from `DEMO_VIDEO_URL` and `PITCH_DECK_URL`, and the start onboarding page embeds the demo video when configured
 
 ## Core Commands
 - `pnpm dev`
